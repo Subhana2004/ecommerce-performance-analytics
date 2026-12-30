@@ -1,5 +1,7 @@
 # Olist E-Commerce Revenue & Delivery Performance
 
+[Open the live interactive dashboard](https://ecommerce-performance-analytics.vercel.app/)
+
 **Data analyst case study · Syeda Subhana**
 
 Analyze the relationship between merchandise sales, order volumes and delivery reliability across Brazil. The project is built on real historical order records, rather than fabricated sales data.
